@@ -6,7 +6,7 @@
   "dateReleased": "2026-12-28",
   "licenseFile": "https://raw.githubusercontent.com/prausch/hubitat-bigassfans/main/LICENSE",
   "documentationLink": "https://github.com/prausch/hubitat-bigassfans",
-  "communityLink": "",
+  "communityLink": "https://community.hubitat.com/t/beta-big-a55-fans-i6-local-haiku-i6-and-es6-on-firmware-3-x/168441",
   "releaseNotes": "First beta. Light control has only been tested against a simulated fan.",
   "drivers": [
     {

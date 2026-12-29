@@ -5,7 +5,8 @@ the fan over your own network, with no cloud, account or bridge.
 
 **Status: beta (0.9.0).** Tested on one fan, a Haiku H/I on firmware 3.3.7 without a light.
 Light control has only been tested against a simulated fan, and changes from outside Hubitat were tested by
-sending them over the network, not with the remote. Reports from other models are very welcome.
+sending them over the network, not with the remote. Reports from other models are very welcome, in the
+[Hubitat forum thread](https://community.hubitat.com/t/beta-big-a55-fans-i6-local-haiku-i6-and-es6-on-firmware-3-x/168441) or as a GitHub issue.
 
 ## What it does
 
