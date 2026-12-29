@@ -1,0 +1,17 @@
+{
+  "author": "Paul Rauschelbach",
+  "gitHubUrl": "https://github.com/prausch",
+  "packages": [
+    {
+      "id": "b4378a7b-3a00-418b-888c-422a6dedcaa0",
+      "name": "Big Ass Fans i6 (local)",
+      "category": "Integrations",
+      "tags": [
+        "LAN",
+        "Climate Control"
+      ],
+      "location": "https://raw.githubusercontent.com/prausch/hubitat-bigassfans/main/packageManifest.json",
+      "description": "Local control of Big Ass Fans ceiling fans (Haiku, i6, es6) on firmware 3.x. No cloud."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "packageName": "Big Ass Fans i6 (local)",
+  "author": "Paul Rauschelbach",
+  "version": "0.9.0",
+  "minimumHEVersion": "2.5.1",
+  "dateReleased": "2026-12-28",
+  "licenseFile": "https://raw.githubusercontent.com/prausch/hubitat-bigassfans/main/LICENSE",
+  "documentationLink": "https://github.com/prausch/hubitat-bigassfans",
+  "communityLink": "",
+  "releaseNotes": "First beta. Light control has only been tested against a simulated fan.",
+  "drivers": [
+    {
+      "id": "41be4a06-20d9-4653-b988-9fb46c376f77",
+      "name": "Big Ass Fans i6 (local)",
+      "namespace": "prausch",
+      "location": "https://raw.githubusercontent.com/prausch/hubitat-bigassfans/main/bigassfans-i6.groovy",
+      "required": true
+    }
+  ]
+}
